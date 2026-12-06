@@ -1,0 +1,6 @@
+{
+  "name": "Cuan Terus",
+  "description": "Aplikasi klik berhadiah Cuan Terus: kumpulkan 5 kali klik untuk mendapatkan bayaran Rp 30.000 per siklus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
